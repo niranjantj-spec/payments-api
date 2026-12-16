@@ -1,2 +1,1 @@
-app: payments-api
-replicas: 2
+replicas: 3
